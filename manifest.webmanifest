@@ -1,7 +1,7 @@
 {
  "name": "UX Voyager",
  "short_name": "UX Voyager",
- "description": "Learn UX, one world at a time",
+ "description": "Learn UX. Slay bad design.",
  "start_url": "./",
  "scope": "./",
  "display": "standalone",
